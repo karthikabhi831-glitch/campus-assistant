@@ -212,7 +212,6 @@
                             },
                             body: JSON.stringify(payload)
                         });
-
                         if (!response.ok) {
                             throw new Error(`API call failed with status: ${response.status}`);
                         }
